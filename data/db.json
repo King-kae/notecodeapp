@@ -1,0 +1,9 @@
+{
+  "9f546211": {
+    "id": "9f546211",
+    "code": "<html>\n<head>\n<title>HTML Sample</title>\n<meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\" />\n<style type=\"text/css\">\nh1 {\n  color: #cca3a3;\n}\n</style>\n<script type=\"text/javascript\">\nalert(\"I am a sample... visit devChallengs.io for more projects\");\n</script>\n</head>\n<body>\n<h1>Heading No.1</h1>\n<input disabled type=\"button\" value=\"Click me\" />\n</body>\n</html>\n",
+    "language": "html",
+    "theme": "vs-dark",
+    "createdAt": "2026-07-11T20:37:17.045Z"
+  }
+}
